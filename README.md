@@ -36,7 +36,7 @@ Key Analysis Areas
 - Customer Tenure
 - Preferred Order Category
 - City Tier Analysis
-- Days Since Last Order
+- Coupon Usage.
 
 Key Business Insights
 
